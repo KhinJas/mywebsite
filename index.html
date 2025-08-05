@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+    
+
+    <header>
+        <div class="logo">
+            <h3>Logo</h3>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="beans.html">Coffee Beans</a></li>
+                <li><a href="brewEquipment.html">Brewing Equipment</a></li>
+                <li><a href="event.html">Events</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="login">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i class="fa-solid fa-circle-user"></i>
+        </div>
+
+    </header>
+
+    <section>
+
+
+    </section>
+
+    <footer>
+
+
+
+    </footer>
+
+    <button onclick="showPopup()">Get Discount</button>
+    
+    <div id="popup" class="box">
+        <div class="boxContent">
+            <span onclick="hidePopup()" class="close">&times;</span>  <!-- for cross sign -->
+            <h2>Get 10% OFF Your First Purchase!</h2>
+            <p>Sign up with your email to receive discount code.</p>
+            <input type="email" id="email" placeholder="Enter your email." required>
+            <br><br>
+            <button type="button" class="btnClaim" onclick="submitEmail()">Claim Discount</button>
+        </div>
+    </div>
+
+
+
+
+</body>
+</html>
